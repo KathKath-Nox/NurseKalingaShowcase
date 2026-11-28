@@ -35,7 +35,7 @@ The practice questions come from [RNPedia](https://www.rnpedia.com).
 
 - React + Vite, Tailwind CSS, installable PWA
 - IndexedDB (Dexie) for local, offline storage
-- Supabase for accounts and sync
+- Neon (Postgres + Neon Auth + Data API) for accounts, sync and the admin view
 - Gemini API for the assistant and course generation
 - pdf.js, Mammoth and Tesseract.js to import PDFs, Word documents and images
 
